@@ -1,5 +1,3 @@
-# TKA-Preparation
-Grade 9 Preparing to TKA 
 <!DOCTYPE html>
 <html lang="id">
 <head>
